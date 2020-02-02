@@ -1,0 +1,72 @@
+# 1.Problem Definition
+**Need Statement:**  For an upcoming event in KLE TECH, there is a need for a robot which can play musical instruments to entertain the audience.
+## 1.1 Questions and Answers
+|Questions|Answers|Objective/Functions/Constraints|
+|---------|-------|-------------------------------|
+|1. Which type of instrument do you want the machine to play?|Drums.|Objective|
+|2. What should be the dimensions of the machine?|1.5 to 2 feet in length breadth and height.|Constraint|
+|3. What else do you want the machine to do?|It should repeat the tune until it is switched off|Function|
+|4. How do you want to on/off the machine?|It should have a switch to on/off|Function|
+|5. What is your budget?|Not more than 4000|Constraint|
+|6. What must be the weight of the machine?|Less than 5 kg|Constraint|
+|7. How many types of tune do you want the machine to play?|It should play 1 or 2 tunes|Constraint|
+|8. Do you want the machine to be portable or fixed?|It should be portable|Objective|
+## 1.2 Basic survey and requirements
+|Observation from the survey|Requirements|
+|---------------------------|------------|
+|1. Weight of the machine|It should be easy to carry and portable|
+|2.Cost|The budget of the machine should be minimum|
+|3.No of tunes to be played|The machine should play 1 or 2 tunes|
+|4.Materials to be used|The materials to be used must be light weight and smooth|
+## 1.3 Identifying client's objectives
+|Sl.no|Objectives|
+|-----|----------|
+|1|Semi automatic robot|
+|2|Portable|
+|3|User friendly|
+|4|Play tunes using drums|
+|5|Two armed robot|
+
+**Problem definition version 1.1:-** Design a semi automatic musical bot, which uses drums to play the tunes. It should be portable and user friendly.
+## 1.4 Identify constraints
+|Sl. no|Constraints|
+|------|-----------|
+|1|Must weigh less than 5 kg's|
+|2|Budget of the machine should be less than 4000|
+|3|Dimensions should be around 1.5 to 2 feet|
+|4|It should play 1 or 2 tunes| 
+
+**Problem definition version 1.2:-** Design a semi automatic musical bot, which uses drums to play the tunes. It should be portable and user friendly. Machine must weigh less than 5 kg's and its dimensions should be around 1.5 to 2 feet.It should play 1 or 2 tunes and the budget to build the machine should be less than 4000.
+
+## Establish functions
+|Sl. no|Functions|
+|------|---------| 
+|1|It should keep repeating the tunes until it is switched off|
+|2|It should have a on/off switch|
+
+**Problem definition version 1.3:-** Design a semi automatic musical bot, which uses drums to play the tunes. It should be portable and user friendly. Machine must weigh less than 5 kg's and its dimensions should be around 1.5 to 2 feet.It should play 1 or 2 tunes and the budget to build the machine should be less than 4000.The machine should keep repeating the tune until the user switches it off and it should have an on/off switch.
+
+# 2. Conceptual Design and Product Architecture
+## Establishing Functions
+|Sl. no|Functions|
+|------|---------|
+|1|It should have a button for on and off|
+|2|It should sense weather the instrument is placed in the correct position|
+|3|It should have a steady and stationary base|
+|4|Hold drum sticks firmly|
+|5|Arms must align with position of the drums|
+|6|Must have stable arm joints|
+|7|Must maintain a steady beat in the song|
+|8|Must repeat the tunes|
+|9|Movement of arms must be smooth and in controlled manner so that it doesn't disturb elasticity of the spring|
+
+## 2.2 Function tree
+![Function Tree](https://github.com/Sushanth98SA/SAM/blob/master/Screenshot%20(3).png?raw=true)
+
+## 2.3 Functional Clustering
+![Function Clustering](https://github.com/Sushanth98SA/SAM/blob/master/Screenshot%20(8).png?raw=true)
+
+
+
+
+ 
