@@ -61,7 +61,7 @@
 |9|Movement of arms must be smooth and in controlled manner so that it doesn't disturb elasticity of the spring|
 
 ## 2.2 Function tree
-![Function Tree](https://github.com/Sushanth98SA/SAM/blob/master/Screenshot%20(3).png?raw=true)
+![Function Tree](https://github.com/O-Division-2019-2020-Even/Repo-04/blob/master/Screenshot%20(11).png?raw=true)
 
 ## 2.3 Functional Clustering
 ![Function Clustering](https://github.com/Sushanth98SA/SAM/blob/master/Screenshot%20(8).png?raw=true)
