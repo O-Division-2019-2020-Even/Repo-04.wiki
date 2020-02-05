@@ -72,7 +72,67 @@
 3. Casing
 
 ## 2.4 Establishing means-Morphological Chart
+## 2.5 Concept Generation
 
+### 2.5.1 Concept 1
+### 2.5.2 Concept 2
+### 2.5.3 Concept 3
+### 2.5.4 Concept 4
+
+## 2.6 Concept Selection
+### 2.6.1 Weightage to objective
+
+|Sl.no| Objectives|Weightages|
+|-----|-----------|----------|
+|1|Semi Automatic|8|
+|2|Portability|7|
+|3|User friendly|6|
+|4|Play tunes using drums|9|
+|5|Two armed robot|5|
+
+### 2.6.2 Pugh Chart
+|Objectives|Concept 1|Concept 2|Concept 3|Concept 4|
+|----------|---------|---------|---------|---------|
+|Semi Automatic|Datum|++|-|+|
+|Portability|Datum|-|+|-|
+|User Friendly|Datum|++|-|+|
+|Play tunes using drums|Datum|0|0|0|
+|Two armed robot|Datum|++|-|+|
+|+ score|0|38|7|14|
+|- score|0|7|19|12|
+|Total|0|31|-12|2|
+
+### 2.6.3 Justification
+|Concepts|Objectives|Score given|Justification|
+|--------|----------|-----------|-------------|
+|Concept 1||||
+||Semiautomatic|0|It is taken as datum|
+||Portability|0|It is taken as datum|
+||User friendly|0|It is taken as datum|
+||Play tunes using drums|0|It is taken as datum|
+||Two armed robot|0|It is taken as datum|
+|Concept 2||||
+||Semiautomatic|16|It does not require much user input|
+||Portability|-7|It requires more precise placement for portability|
+||User friendly|12|Drums can be drummed with it easily|
+||Play tunes using drums|0|It plays the tunes using drums|
+||Two armed robot|0|It has two arm like sticks which beats the drums|
+|Concept 3||||
+||Semi automatic|-8|It requires some user input|
+||Portability|7|It is easily portable|
+||User friendly|-6|The placement of the drums plays a major role to play|
+||Play tunes using drums|0|It plays the tunes using drums|
+||Two armed robot|-5|It is just a single armed robot|
+|Concept 4||||
+||Semi automatic|8|It does not require much of user input|
+||Portability|-7|It is not easy to carry|
+||User friendly|6|It is easy to use and has no problem with placement of drums|
+||Play tunes using drums|0|It plays the tunes using drums|
+||Two armed robot|5|Since it has two arm like sticks to beat the drums|
+
+### 2.6.4 Selected Design
+
+ 
 
 
 
