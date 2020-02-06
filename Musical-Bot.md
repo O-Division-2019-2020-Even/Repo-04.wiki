@@ -43,6 +43,8 @@
 |------|---------| 
 |1|It should keep repeating the tunes until it is switched off|
 |2|It should have a on/off switch|
+|3|It should move sticks according to tunes|
+|4|It should have a steady base|
 
 **Problem definition version 1.3:-** Design a semi automatic musical bot, which uses drums to play the tunes. It should be portable and user friendly. Machine must weigh less than 5 kg's and its dimensions should be around 1.5 to 2 feet.It should play 1 or 2 tunes and the budget to build the machine should be less than 4000.The machine should keep repeating the tune until the user switches it off and it should have an on/off switch.
 
