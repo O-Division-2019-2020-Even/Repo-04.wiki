@@ -76,6 +76,8 @@
 ## 2.5 Concept Generation
 
 ### 2.5.1 Concept 1
+![Concept 1](https://github.com/O-Division-2019-2020-Even/Repo-04/blob/master/WhatsApp%20Image%202020-02-04%20at%2011.13.20%20PM.jpeg?raw=true)
+
 ### 2.5.2 Concept 2
 ![Concept 2](https://github.com/O-Division-2019-2020-Even/Repo-04/blob/master/WhatsApp%20Image%202020-02-04%20at%2011.12.35%20PM.jpeg?raw=true)
 
