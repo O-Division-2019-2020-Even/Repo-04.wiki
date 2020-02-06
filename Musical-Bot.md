@@ -77,6 +77,8 @@
 
 ### 2.5.1 Concept 1
 ### 2.5.2 Concept 2
+![Concept 2](https://github.com/O-Division-2019-2020-Even/Repo-04/blob/master/WhatsApp%20Image%202020-02-04%20at%2011.12.35%20PM.jpeg?raw=true)
+
 ### 2.5.3 Concept 3
 ![image](https://user-images.githubusercontent.com/59999251/73901126-d94ae280-48b7-11ea-9933-4464e805249b.png)
 
