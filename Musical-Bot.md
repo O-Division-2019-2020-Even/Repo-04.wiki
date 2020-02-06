@@ -139,6 +139,7 @@
 ||Two armed robot|5|Since it has two arm like sticks to beat the drums|
 
 ### 2.6.4 Selected Design
+![Concept 2](https://github.com/O-Division-2019-2020-Even/Repo-04/blob/master/WhatsApp%20Image%202020-02-04%20at%2011.12.35%20PM.jpeg?raw=true)
 
  
 
