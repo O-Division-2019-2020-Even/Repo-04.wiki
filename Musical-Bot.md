@@ -25,15 +25,15 @@
 |2|Portable|
 |3|User friendly|
 |4|Play tunes using drums|
-|5|Two armed robot|
+|5|Quick movement of arms to play melodious tunes|
 
 **Problem definition version 1.1:-** Design a semi automatic musical bot, which uses drums to play the tunes. It should be portable and user friendly.
 ## 1.4 Identify constraints
 |Sl. no|Constraints|
 |------|-----------|
 |1|Must weigh less than 5 kg's|
-|2|Budget of the machine should be less than 4000|
-|3|Dimensions should be around 1.5 to 2 feet|
+|2|Budget of the machine should be less than Rs.4000|
+|3|Dimensions should be around 1.5 to 2 feet in length,breadth and height|
 |4|It should play 1 or 2 tunes| 
 
 **Problem definition version 1.2:-** Design a semi automatic musical bot, which uses drums to play the tunes. It should be portable and user friendly. Machine must weigh less than 5 kg's and its dimensions should be around 1.5 to 2 feet.It should play 1 or 2 tunes and the budget to build the machine should be less than 4000.
