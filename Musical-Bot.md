@@ -80,6 +80,7 @@
 ![image](https://user-images.githubusercontent.com/59999251/73901126-d94ae280-48b7-11ea-9933-4464e805249b.png)
 
 ### 2.5.4 Concept 4
+![image](https://user-images.githubusercontent.com/59999251/73901413-b5d46780-48b8-11ea-9658-0bdbbc5c66d0.png)
 
 ## 2.6 Concept Selection
 ### 2.6.1 Weightage to objective
