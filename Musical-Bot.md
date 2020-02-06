@@ -7,7 +7,7 @@
 |2. What should be the dimensions of the machine?|1.5 to 2 feet in length breadth and height.|Constraint|
 |3. What else do you want the machine to do?|It should repeat the tune until it is switched off|Function|
 |4. How do you want to on/off the machine?|It should have a switch to on/off|Function|
-|5. What is your budget?|Not more than 4000|Constraint|
+|5. What is your budget?|Not more than Rs.4000|Constraint|
 |6. What must be the weight of the machine?|Less than 5 kg|Constraint|
 |7. How many types of tune do you want the machine to play?|It should play 1 or 2 tunes|Constraint|
 |8. Do you want the machine to be portable or fixed?|It should be portable|Objective|
@@ -36,7 +36,7 @@
 |3|Dimensions should be around 1.5 to 2 feet in length,breadth and height|
 |4|It should play 1 or 2 tunes| 
 
-**Problem definition version 1.2:-** Design a semi automatic musical bot, which uses drums to play the tunes. It should be portable and user friendly. Machine must weigh less than 5 kg's and its dimensions should be around 1.5 to 2 feet.It should play 1 or 2 tunes and the budget to build the machine should be less than 4000.
+**Problem definition version 1.2:-** Design a semi automatic musical bot, which uses drums to play the tunes. It should be portable and user friendly. Machine must weigh less than 5 kg's and its dimensions should be around 1.5 to 2 feet.It should play 1 or 2 tunes and the budget to build the machine should be less than Rs.4000.
 
 ## Establish functions
 |Sl. no|Functions|
@@ -46,7 +46,7 @@
 |3|It should move sticks according to tunes|
 |4|It should have a steady base|
 
-**Problem definition version 1.3:-** Design a semi automatic musical bot, which uses drums to play the tunes. It should be portable and user friendly. Machine must weigh less than 5 kg's and its dimensions should be around 1.5 to 2 feet.It should play 1 or 2 tunes and the budget to build the machine should be less than 4000.The machine should keep repeating the tune until the user switches it off and it should have an on/off switch.
+**Problem definition version 1.3:-** Design a semi automatic musical bot, which uses drums to play the tunes. It should be portable and user friendly. Machine must weigh less than 5 kg's and its dimensions should be around 1.5 to 2 feet.It should play 1 or 2 tunes and the budget to build the machine should be less than Rs.4000.The machine should keep repeating the tune until the user switches it off and it should have an on/off switch.
 
 # 2. Conceptual Design and Product Architecture
 ## Establishing Functions
