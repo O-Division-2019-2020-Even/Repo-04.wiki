@@ -77,6 +77,8 @@
 ### 2.5.1 Concept 1
 ### 2.5.2 Concept 2
 ### 2.5.3 Concept 3
+![image](https://user-images.githubusercontent.com/59999251/73901126-d94ae280-48b7-11ea-9933-4464e805249b.png)
+
 ### 2.5.4 Concept 4
 
 ## 2.6 Concept Selection
