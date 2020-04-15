@@ -147,6 +147,7 @@
 
 
 ### 3 Code
+1] BEAT NAME = WILLIAM TELL OVERTUNE.
 int striketime = 100; // the length of time the motor will be on
 
 // will hold the delay times for various beats
@@ -268,4 +269,108 @@ delay(slowbeat);
 }
 
 
+ 
+2]  BEAT NAME=FIX NO ONE
+
+int striketime = 100; // striketime must be less than 190 for this beat to work properly
+int fastbeat = 0;
+
+int beat = 0;
+
+
+int slowbeat = 0;
+
+
+// Software by Ponytrap / Quentin and Hilary Thomas-Oliver
+
+void setup() {
+
+pinMode(7, OUTPUT);
+
+pinMode(8, OUTPUT);
+
+fastbeat = 190 - striketime;
+
+beat = 380 - striketime;
+
+slowbeat = 570 - striketime;
+
+}
+
+void loop() {
+
+digitalWrite(7, HIGH);
+
+delay(striketime);
+
+digitalWrite(7, LOW);
+
+
+delay(fastbeat);
+
+digitalWrite(8, HIGH);
+
+delay(striketime);
+
+digitalWrite(8, LOW);
+
+delay(fastbeat);
+
+digitalWrite(7, HIGH);
+
+delay(striketime);
+
+digitalWrite(7, LOW);
+
+delay(slowbeat);
+
+digitalWrite(8, HIGH);
+
+delay(striketime);
+
+digitalWrite(8, LOW);
+
+delay(beat);
+
+digitalWrite(7, HIGH);
+
+delay(striketime);
+
+digitalWrite(7, LOW);
+
+delay(fastbeat);
+
+digitalWrite(8, HIGH);
+
+delay(striketime);
+
+digitalWrite(8, LOW);
+
+delay(beat);
+
+digitalWrite(7, HIGH);
+
+delay(striketime);
+
+digitalWrite(7, LOW);
+
+delay(beat);
+
+digitalWrite(8, HIGH);
+
+delay(striketime);
+
+digitalWrite(8, LOW);
+
+delay(beat);
+
+digitalWrite(7, HIGH);
+
+delay(striketime);
+
+digitalWrite(7, LOW);
+
+delay(beat);
+
+}
  
