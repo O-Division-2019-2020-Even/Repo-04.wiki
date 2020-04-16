@@ -143,10 +143,9 @@
 ### 2.6.4 Selected Design
 ![Concept 2](https://github.com/O-Division-2019-2020-Even/Repo-04/blob/master/WhatsApp%20Image%202020-02-04%20at%2011.12.35%20PM.jpeg?raw=true)
 
- 
+### 3 Circuit diagram:
 
-
-### 3 Code
+### 4 Code
 1] BEAT NAME = WILLIAM TELL OVERTUNE.
 int striketime = 100; // the length of time the motor will be on
 
