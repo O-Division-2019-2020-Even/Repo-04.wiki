@@ -145,10 +145,17 @@
 
 ### 3 Circuit diagram:
 ![](https://github.com/O-Division-2019-2020-Even/Repo-04/blob/master/circuit.jpeg)
-### 4 Code
-1] BEAT NAME = WILLIAM TELL OVERTUNE.
-int striketime = 100; // the length of time the motor will be on
 
+### Flowchart
+![](https://github.com/O-Division-2019-2020-Even/Repo-04/blob/master/flow%20chart.jpeg)
+
+
+
+
+
+
+
+### code.
 // will hold the delay times for various beats
 int fastbeat = 0;
 
