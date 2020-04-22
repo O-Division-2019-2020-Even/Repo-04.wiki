@@ -8,3 +8,6 @@
 |06|Stick|Wood|-|2|-|
 |07|Rod|Aluminium|1inch(diameter)10 inch(length)|1|-|
 |08|bluetooth|     |HC05|1
+|09|male and female wires|   |    | 10-15|
+|10|pulleys| plastic|help in movement of arm|
+|11| hose clampls|metal|provide pressure on the clamping area|
