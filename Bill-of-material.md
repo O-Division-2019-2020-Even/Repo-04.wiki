@@ -5,5 +5,6 @@
 |03|Housing of the micro controller| foam sheet|10mm(thickness)8*12 inch(width,height)|1|Cutting |
 |04|Diode|-|-|2|-|
 |05|Spring|Steel|-|2|-|
-|06|Strick|Wood|-|2|-|
+|06|Stick|Wood|-|2|-|
 |07|Rod|Aluminium|1inch(diameter)10 inch(length)|1|-|
+|08|bluetooth|     |HC05|1
