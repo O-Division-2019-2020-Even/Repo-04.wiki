@@ -12,3 +12,5 @@
 
 ## 3d model
 ![](https://github.com/O-Division-2019-2020-Even/Repo-04/blob/master/WhatsApp%20Image%202020-05-05%20at%202.54.06%20PM.jpeg)
+
+![](https://github.com/O-Division-2019-2020-Even/Repo-04/blob/master/WhatsApp%20Image%202020-05-10%20at%208.20.44%20PM.jpeg)
