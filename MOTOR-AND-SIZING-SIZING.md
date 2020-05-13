@@ -5,7 +5,9 @@
 RADIUS:
        3.937mg
 
-TORQUE: m*g*r
+TORQUE:
+ m*g*r
+
         0.914 * 9.81 * 3.937
         7.4850 kgcm.
     
