@@ -19,10 +19,14 @@ RPM used 60rpm.
 
 ## BATTERY SIZNG:
                  current required for 12v dc motor : 0.20 amps
+
                  total current required 2*0.2 =0.4
+
                  approximate time of usage 3hours
+
                  voltage required by 12V
+
                 battery needed 0.4*3 = 1.2AH
-                  specification of battery required is 12V 1.2Ah
-                            
+
+                 specification of battery required is 12V 1.2Ah                            
       
